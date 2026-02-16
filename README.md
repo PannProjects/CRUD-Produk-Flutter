@@ -2,6 +2,8 @@
 
 Aplikasi mobile **CRUD Produk** yang dibangun menggunakan **Flutter** sebagai frontend dan **PHP Native** sebagai backend REST API. Data disimpan di database **MySQL** menggunakan **PDO**.
 
+> 📌 Repository ini sudah mencakup **frontend (Flutter)** dan **backend (PHP)** dalam satu project.
+
 ---
 
 ## ✨ Fitur
@@ -78,10 +80,12 @@ project_pertama/
 
 ### 1. Setup Backend
 
+Backend sudah tersedia di folder `crudproduk/` dalam repository ini.
+
 1. Buka **Laragon** dan pastikan Apache & MySQL sudah berjalan
-2. Copy folder `crudproduk/` ke `C:\laragon\www\crudproduk`
+2. Copy folder `crudproduk/` dari repo ini ke `C:\laragon\www\crudproduk`
 3. Buka **phpMyAdmin** (`http://localhost/phpmyadmin`)
-4. Jalankan isi file `database.sql` untuk membuat database dan tabel
+4. Import atau jalankan isi file `crudproduk/database.sql` untuk membuat database dan tabel
 
 ### 2. Konfigurasi Base URL
 
